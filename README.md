@@ -1,4 +1,4 @@
-# 🎯 PrepPioneer - AI-Powered Interview Preparation Platform
+# 🎯 PrepPioneer - AI-Powered Interview And Test Preparation Platform
 
 [![CI/CD](https://github.com/yourusername/prepioneer/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/yourusername/prepioneer/actions)
 [![Tests](https://img.shields.io/badge/tests-17%20passing-brightgreen)](./server/__tests__)
